@@ -160,20 +160,12 @@
     "quote": "Please Use New Cinema App. I have recently uploaded. Go to our telegram channel and download it."
   },
   {
-    "pkg": "com.community.oneroom",
+    "pkg": "__com.community.oneroom",
     "version": "4.0.03.1028.03b",
     "update_url": "https://telegram.me/OttMods4U",
     "features": "",
     "quote_active": true,
     "quote": "Quality and Download Issue Fixed ✓. New Version (v4.0.03.1028.03b) Uploaded. Go to our telegram channel and download it. ~ "
-  },
-  {
-    "pkg": "off_com.community.mbox.in",
-    "version": "4.0.03.1016.03",
-    "update_url": "https://telegram.me/OttMods4U",
-    "features": "✦ Now Update Issue Fixed ✓\n✦ Buffering Problem Fixed\n✦ Video Not Playing Fixed\n✦ Download Quality Unlocked\n✦ High-Speed Ultra Streaming\n✦ Overall Performance Improved\n⛔ Go to our telegram channel and download it.",
-    "quote_active": false,
-    "quote": "New Version Coming soon. Join our telegram channel until and wait."
   },
   {
     "pkg": "in.mohalla.quicktv",
