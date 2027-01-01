@@ -96,12 +96,12 @@
     "quote": "officially new version v3.3.2 released. Go to our telegram channel and download it."
   },
   {
-    "pkg": "com.discoveryplus.mobile.android",
-    "version": "6.0.0",
+    "pkg": "com.external.castle",
+    "version": "2.1.5",
     "update_url": "https://telegram.me/OttMods4U",
     "features": "Improved user interface\nAdded new features\nBug fixes & improvements\nEnhanced security",
-    "quote_active": false,
-    "quote": "officially new version v3.2.8 released. Go to our telegram channel and download it."
+    "quote_active": true,
+    "quote": "New Mod Version v2.1.5 Released. Go to our telegram channel and download it."
   },
   {
     "pkg": "com.alphaware.reelShort",
