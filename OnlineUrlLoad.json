@@ -1,14 +1,14 @@
 [
   {
     "pckg_id": "com.sk.animeworld",
-    "base_domain": "watchanimeworld.in",
-    "home_url": "https://watchanimeworld.in/",
+    "base_domain": "watchanimeworld.me",
+    "home_url": "https://watchanimeworld.me/",
     "mega_domains": ["mega.nz","mega.io"]
   },
   {
     "pckg_id": "com.animeworld.ottmods4u",
-    "base_domain": "watchanimeworld.one",
-    "home_url": "https://watchanimeworld.one/",
+    "base_domain": "watchanimeworld.me",
+    "home_url": "https://watchanimeworld.me/",
     "mega_domains": ["mega.nz", "mega.io"]
  },
   {
